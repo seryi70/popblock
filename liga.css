@@ -1,0 +1,14 @@
+.js-b-block,
+.subs-banner-wrap,
+.remp-banner,
+.aries_stage.aries_sticky,
+#catfish-wrapper,
+#div-gpt-ad-BRANDING,
+#div-gpt-ad-bottom {
+  display: none !important;
+}
+
+/* The site adds this padding to make room for the background ad. */
+body[data-branding] {
+  padding-top: 0 !important;
+}
