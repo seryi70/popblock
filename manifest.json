@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "popblock",
   "version": "0.1.0",
-  "description": "Removes the ads on autoscout24.be.",
+  "description": "Removes the ads on autoscout24.be and the pop-up and side ads on news.liga.net.",
   "permissions": ["declarativeNetRequest"],
   "declarative_net_request": {
     "rule_resources": [{ "id": "autoscout24", "enabled": true, "path": "autoscout24.rules.json" }]
@@ -11,6 +11,11 @@
     {
       "matches": ["https://www.autoscout24.be/*"],
       "css": ["autoscout24.css"],
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["https://news.liga.net/*"],
+      "css": ["liga.css"],
       "run_at": "document_start"
     }
   ]
