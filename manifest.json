@@ -1,11 +1,14 @@
 {
   "manifest_version": 3,
   "name": "popblock",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Removes the ads on autoscout24.be and the pop-up and side ads on liga.net.",
   "permissions": ["declarativeNetRequest"],
   "declarative_net_request": {
-    "rule_resources": [{ "id": "autoscout24", "enabled": true, "path": "autoscout24.rules.json" }]
+    "rule_resources": [
+      { "id": "autoscout24", "enabled": true, "path": "autoscout24.rules.json" },
+      { "id": "liga", "enabled": true, "path": "liga.rules.json" }
+    ]
   },
   "content_scripts": [
     {

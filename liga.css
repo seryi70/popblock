@@ -1,4 +1,6 @@
 .js-b-block,
+.news-list-sidebar > :not(.news-list-sidebar__widget),
+.article-sidebar > :not(.article-sidebar__widget),
 .subs-banner-wrap,
 .remp-banner,
 .aries_stage.aries_sticky,
